@@ -9,7 +9,7 @@ export interface GpsCollarRequest {
 
 export class GpsCollarService {
   private readonly log = new Logger('gps-collar');
-  private readonly maxRetries = 2;
+  private readonly maxRetries = 4;
 
   async handle(req: GpsCollarRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
