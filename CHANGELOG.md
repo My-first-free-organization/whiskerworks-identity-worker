@@ -1,5 +1,4 @@
 # Changelog
 
-## Sprint 5009 (2026-11-30 14:21)
-- GPS collar: payments service hardening
-- Retry policy aligned with platform defaults
+## Sprint 155
+- identity-worker: maintenance and dependency updates (2026-12-02 08:03)
