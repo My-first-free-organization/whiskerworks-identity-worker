@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 179
-- identity-worker: maintenance and dependency updates (2026-12-11 08:08)
+## Sprint 185
+- identity-worker: maintenance and dependency updates (2026-12-15 14:49)
